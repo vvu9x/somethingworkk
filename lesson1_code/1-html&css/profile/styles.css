@@ -1,0 +1,54 @@
+*   {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* 不要撑开盒子 让元素的 padding 和 border 都包含在 width 和 height 之内*/
+}
+
+body{
+    background-color: #f8f8f8;
+    color: #333;
+    padding: 1rem;
+    /* rem 相对根元素 html的 font size来计算的，是一个相对单位 */
+}
+header{
+    background-color: #222;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+}
+
+header h1{
+    margin-bottom: 0.5rem;
+}
+
+.nav-list {
+    display: flex;
+    justify-content: center;
+    /* 主轴 */
+    /* align-items: center;交叉轴 */
+    list-style: none;
+    gap: 1rem;
+    /* z自动会有1rem间距 */
+}
+
+.nav-list a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.nav-list a:hover,
+.nav-list a:focus{
+    outline-offset: 2px;
+    outline-color: #0077cc;
+    outline-style: solid;
+    /* 支持无障碍，键盘focus时候能看到聚焦状态 */
+}
+.hero{
+    background-color: #e0eaff;
+    padding: 2rem 1rem;
+    margin-top: 1rem;
+    text-align: center;
+    border-radius: 8px;
+}
